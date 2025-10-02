@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section id="familiaForm">
+        <h3>Datos de las Familias</h3>
+    <input type="text" id="familiaForm_inNombre" placeholder="Nombre de la familia">
+    <input type="number" id="familiaForm_inNiños" placeholder="Numero de niños">
+    <input type="number" id="familiaForm_inAdultos" placeholder="Numero de adultos">
+    <button id="mainForm_btProcesar">Procesar</button>
+            
+    </section>
+
+    <section id="mainForm">
+        <h3>Info del teatro</h3>
+        <div id="mainForm_Salida"></div>
+    </section>
+
+    <script type="module">
+        import Cl_Principal from "./dist/principal.js";
+        new Cl_Principal()
+    </script>
+</body>
+</html>
